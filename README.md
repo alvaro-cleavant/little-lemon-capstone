@@ -1,66 +1,231 @@
 # Little Lemon Capstone
 
-A responsive React restaurant website and table reservation demonstration for the Meta Front-End Developer Capstone. The focus is the booking workflow, not an ordering platform or a production restaurant system.
+A responsive restaurant website and table reservation application built with React for the Meta Front-End Developer Professional Certificate capstone project.
 
-## Run locally
+## Preview
 
-Install Node.js 20 or 22 and npm. In the project directory:
+![Little Lemon Homepage](docs/home-desktop-preview.png)
 
-```sh
-npm install
+[Booking Page](docs/booking-desktop-preview.png) |
+[Mobile Layout](docs/home-mobile-preview.png) |
+[Booking Confirmation](docs/confirmation-desktop-preview.png)
+
+## Features
+
+- Restaurant homepage with seasonal specials and restaurant information.
+- Responsive navigation and page layouts.
+- Interactive table reservation form.
+- Dynamic reservation times based on the selected date.
+- Client-side form validation with meaningful error messages.
+- Reservation confirmation with a booking summary.
+- Session storage for retaining the latest reservation.
+- Accessible form controls and keyboard navigation.
+- Unit and component tests.
+
+## Technology Stack
+
+- React 18
+- Create React App
+- React Router
+- JavaScript
+- HTML5 and CSS3
+- CSS Grid and Flexbox
+- React Hooks
+- Jest
+- React Testing Library
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js 20 or 22
+- npm
+- Git
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/alvaro-cleavant/little-lemon-capstone.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd little-lemon-capstone
+```
+
+Install the dependencies:
+
+```bash
+npm ci
+```
+
+Start the development server:
+
+```bash
 npm start
 ```
 
-Open http://localhost:3000. For the tests and production build:
+Open http://localhost:3000 in your browser.
 
-```sh
+## Application Routes
+
+| Route                | Description              |
+| -------------------- | ------------------------ |
+| `/`                  | Restaurant homepage      |
+| `/booking`           | Table reservation form   |
+| `/confirmed-booking` | Reservation confirmation |
+
+## Project Structure
+
+```text
+src/
+├── assets/
+├── components/
+│   ├── BookingForm.js
+│   ├── BookingForm.test.js
+│   ├── Chicago.js
+│   ├── Footer.js
+│   ├── Header.js
+│   ├── Hero.js
+│   ├── Main.js
+│   ├── Nav.js
+│   └── Specials.js
+├── pages/
+│   ├── HomePage.js
+│   ├── BookingPage.js
+│   └── ConfirmedBooking.js
+├── utils/
+│   ├── api.js
+│   ├── booking.js
+│   └── booking.test.js
+├── App.js
+├── App.test.js
+├── index.js
+├── index.css
+└── setupTests.js
+```
+
+## Booking System
+
+The reservation form allows users to select:
+
+- Reservation date
+- Available time
+- Number of guests (1–10)
+- Occasion (Birthday or Anniversary)
+
+The `BookingPage` component manages available reservation times using the `useReducer` hook.
+
+The `BookingForm` component manages user input through controlled components and dispatches updates when the selected date changes.
+
+After a successful submission, users are redirected to a confirmation page displaying their reservation details.
+
+## Form Validation
+
+The booking form handles the following scenarios:
+
+- Missing required fields.
+- Invalid or past reservation dates.
+- Unavailable reservation times.
+- Guest counts outside the permitted range.
+- Non-integer guest counts.
+- Invalid occasion values.
+- Submission failures.
+- Duplicate submissions while a request is pending.
+
+Validation errors are displayed alongside the relevant form fields.
+
+## API Integration
+
+The application uses a local adaptation of the course-provided mock API.
+
+- `fetchAPI(date)` retrieves available reservation times.
+- `submitAPI(formData)` simulates submitting a reservation.
+
+[Original course API](https://raw.githubusercontent.com/courseraap/capstone/main/api.js)
+
+The API is intended for educational purposes. Reservations are simulated and are not stored on a real server.
+
+## UX/UI Design
+
+The application follows the Little Lemon brand identity, using its original color palette, typography and restaurant imagery.
+
+### Brand Colors
+
+| Color          | Hex       |
+| -------------- | --------- |
+| Primary Green  | `#495E57` |
+| Primary Yellow | `#F4CE14` |
+| Peach          | `#EE9972` |
+| Light Peach    | `#FBDABB` |
+| Light Gray     | `#EDEFEE` |
+| Charcoal       | `#333333` |
+
+### Typography
+
+- Markazi Text — Headings
+- Karla — Body text
+
+### Design Resources
+
+- [Design Rationale](docs/DESIGN.md)
+- [Brand Style Guide](docs/brand-style-guide.png)
+- [Original Homepage Reference](docs/original-homepage-reference.png)
+- [Desktop and Mobile Wireframes](docs/wireframes.svg)
+
+The design documentation includes low-fidelity wireframes and desktop and mobile layout previews.
+
+## Accessibility
+
+The application incorporates accessibility considerations, including:
+
+- Semantic HTML elements.
+- Descriptive image alternative text.
+- Associated form labels.
+- ARIA attributes for validation errors.
+- Visible keyboard focus indicators.
+- Skip-to-content navigation.
+- Reduced-motion support.
+- Responsive layouts for different screen sizes.
+
+## Testing
+
+Run the automated tests using:
+
+```bash
 npm test -- --watchAll=false
+```
+
+The project includes 21 test cases covering:
+
+- Component rendering.
+- Reservation time initialization.
+- Reservation time updates.
+- Form validation.
+- Invalid guest counts.
+- Unavailable reservation times.
+- Successful and failed submissions.
+- Navigation and booking confirmation.
+
+## Production Build
+
+To generate a production-ready build:
+
+```bash
 npm run build
 ```
 
-The project uses Create React App (react-scripts 5), React 18, React Router 6, plain CSS and React Testing Library. The course asks for Create React App, so the project retains that tooling even though CRA is deprecated. `npm install` generates a lockfile; commit that lockfile with the project. No real credentials are needed.
+The production files will be generated in the `build` directory.
 
-## Main features
+When deploying the application, configure the hosting service to serve `index.html` for React Router routes.
 
-- `/`: restaurant introduction, seasonal specials and restaurant story.
-- `/booking`: controlled date, time, guests and occasion inputs. `BookingPage` holds the available times reducer and passes its state and dispatch to `BookingForm`.
-- `/confirmed-booking`: successful booking summary; session storage keeps the latest demo booking during refreshes in the same tab.
-- Responsive layout, semantic landmarks, labeled fields, visible keyboard focus, skip link, associated inline errors, reduced-motion support.
-- Date changes refresh the course API's times and reset the selected time. Validation handles past/invalid dates, missing or unavailable times, guest counts outside 1–10 (including decimals), invalid occasions and empty availability. Submission errors allow retry.
+## Acknowledgments
 
-## API
+This project was developed as part of the Meta Front-End Developer Professional Certificate on Coursera.
 
-`src/utils/api.js` adapts the [official course API](https://raw.githubusercontent.com/courseraap/capstone/main/api.js) to local ES module exports so the application and tests do not depend on executing a remotely hosted script. The mock uses the day of the month to generate time slots, and `submitAPI` always returns true. Failure handling is exercised with mocked responses. There is no server, real table inventory or persistent reservation service; the application does not prevent double bookings across users. Times are the course's simulated time slots, not real-world restaurant availability. Date validation uses the browser's local calendar date. Session storage is optional and is not a booking database.
+Little Lemon branding, restaurant imagery and the mock booking API are based on the course-provided materials.
 
-## Design
-
-See `docs/brand-style-guide.png`, `docs/original-homepage-reference.png`, `docs/wireframes.svg` and `docs/DESIGN.md`. The homepage adapts the course-provided mobile reference for a responsive layout. Import the wireframe SVG into Figma and customize the design there; no editable native Figma project is included. Image assets came from the supplied course design archive. Menu names and prices are sample content. Markazi Text and Karla are loaded from Google Fonts with local system fallbacks.
-
-## Structure
-
-- `src/components`: shared layout, menu and booking form.
-- `src/pages`: homepage, reservation and confirmation routes.
-- `src/utils`: course API, date helpers, reducer and validation.
-- `*.test.js`: unit and component tests for booking state, validation and submission/navigation.
-
-## Manual review
-
-1. Open the homepage at desktop and mobile widths; check navigation, images and layout.
-2. Choose Reserve a table, change the date and verify that available time options are refreshed and selection cleared.
-3. Attempt submission without a time; try a past date, 0, 11 and fractional guests. Verify clear messages and that the form does not submit.
-4. Select a valid date, time, guests and occasion; submit and verify the confirmation summary.
-5. Refresh the confirmation page and verify the summary persists in the same browser tab.
-6. Navigate using the keyboard and check focus indicators, input labels and error messages.
-7. Run the automated tests and production build.
-
-If deploying the production build with BrowserRouter, configure the host to serve `index.html` for unknown application paths.
-
-## Git
-
-If you already initialized a CRA project and Git repository, copy these project files into it (keep its `.git` directory). Review the changes, install dependencies, test, then commit the work. Do not commit `node_modules` or `build`.
-
-## Verification status
-
-The reference source and tests are included. Installation, CRA test execution, production build and browser testing must be completed locally because the preparation environment could not reach the npm registry. No GitHub repository has been created or pushed by this project package.
-
-Preparation checks: 19 JavaScript/JSX files parsed without syntax errors; 16 standalone assertions of API/date/reducer/validation behavior passed. Static Chromium layout previews at 1440 and 390 pixels showed no horizontal overflow. These checks do not substitute for running the Jest/React Testing Library suite or testing navigation and form interaction in the real application.
+This application is an educational demonstration and does not process real restaurant reservations.
