@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1000" viewBox="0 0 1440 1000">
+<rect width="1440" height="1000" fill="#e9eceb"/>
+<text x="28" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#333">Little Lemon | Reservation experience — low-fidelity wireframes</text>
+<text x="28" y="58" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#333">01 Home — desktop</text>
+<rect x="28" y="72" width="440" height="468" rx="5" fill="#fff" stroke="#a2aaa7"/>
+<rect x="28" y="72" width="440" height="40" rx="0" fill="#f4f5f4" stroke="#a2aaa7"/>
+<text x="38" y="96" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#333">Little Lemon</text>
+<text x="353" y="96" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#333">Home  Menu  Book</text>
+<rect x="42" y="126" width="412" height="145" rx="5" fill="#e2e6e4" stroke="none"/>
+<text x="54" y="155" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#333">Little Lemon</text>
+<text x="54" y="175" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#333">Chicago</text>
+<rect x="54" y="190" width="190" height="5" rx="2" fill="#a7b0ac" stroke="none"/>
+<rect x="54" y="202" width="170" height="5" rx="2" fill="#a7b0ac" stroke="none"/>
+<rect x="54" y="223" width="116" height="28" rx="5" fill="#8e9994" stroke="none"/>
+<text x="64" y="242" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="white">Reserve a table</text>
+<rect x="298" y="140" width="140" height="114" rx="5" fill="#d7ddda" stroke="#a2aaa7"/>
+<path d="M298 140l140 114m0 -114l-140 114" stroke="#aab3ad" fill="none"/>
+<text x="42" y="298" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#333">This week's specials</text>
+<rect x="42" y="312" width="130" height="125" rx="5" fill="#f5f5f5" stroke="#a2aaa7"/>
+<rect x="47" y="317" width="120" height="60" rx="5" fill="#d7ddda" stroke="#a2aaa7"/>
+<path d="M47 317l120 60m0 -60l-120 60" stroke="#aab3ad" fill="none"/>
+<text x="50" y="395" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#333">Greek salad</text>
+<rect x="50" y="407" width="108" height="5" rx="2" fill="#a7b0ac" stroke="none"/>
+<rect x="50" y="418" width="90" height="5" rx="2" fill="#a7b0ac" stroke="none"/>
+<rect x="183" y="312" width="130" height="125" rx="5" fill="#f5f5f5" stroke="#a2aaa7"/>
+<rect x="188" y="317" width="120" height="60" rx="5" fill="#d7ddda" stroke="#a2aaa7"/>
+<path d="M188 317l120 60m0 -60l-120 60" stroke="#aab3ad" fill="none"/>
+<text x="191" y="395" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#333">Bruschetta</text>
+<rect x="191" y="407" width="108" height="5" rx="2" fill="#a7b0ac" stroke="none"/>
+<rect x="191" y="418" width="90" height="5" rx="2" fill="#a7b0ac" stroke="none"/>
+<rect x="324" y="312" width="130" height="125" rx="5" fill="#f5f5f5" stroke="#a2aaa7"/>
+<rect x="329" y="317" width="120" height="60" rx="5" fill="#d7ddda" stroke="#a2aaa7"/>
+<path d="M329 317l120 60m0 -60l-120 60" stroke="#aab3ad" fill="none"/>
+<text x="332" y="395" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#333">Penne</text>
+<rect x="332" y="407" width="108" height="5" rx="2" fill="#a7b0ac" stroke="none"/>
+<rect x="332" y="418" width="90" height="5" rx="2" fill="#a7b0ac" stroke="none"/>
+<rect x="42" y="452" width="412" height="58" rx="5" fill="#e6e9e7" stroke="#a2aaa7"/>
+<text x="53" y="474" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#333">Our story</text>
+<rect x="53" y="486" width="230" height="5" rx="2" fill="#a7b0ac" stroke="none"/>
+<rect x="28" y="518" width="440" height="22" rx="0" fill="#e2e6e4" stroke="#a2aaa7"/>
+<text x="42" y="533" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#333">Little Lemon  •  Footer navigation</text>
+<text x="500" y="58" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#333">02 Booking — desktop</text>
+<rect x="500" y="72" width="440" height="468" rx="5" fill="#fff" stroke="#a2aaa7"/>
+<rect x="500" y="72" width="440" height="40" rx="0" fill="#f4f5f4" stroke="#a2aaa7"/>
+<text x="510" y="96" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#333">Little Lemon</text>
+<text x="825" y="96" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#333">Home  Menu  Book</text>
+<rect x="514" y="126" width="412" height="70" rx="5" fill="#d8dfdb" stroke="none"/>
+<text x="526" y="155" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#333">Reserve a table</text>
+<rect x="526" y="171" width="240" height="5" rx="2" fill="#a7b0ac" stroke="none"/>
+<rect x="514" y="210" width="262" height="284" rx="5" fill="#fff" stroke="#a2aaa7"/>
+<text x="526" y="235" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#333">Your reservation</text>
+<text x="526" y="252" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#333">Choose date</text>
+<rect x="526" y="260" width="110" height="34" rx="5" fill="#fff" stroke="#a2aaa7"/>
+<text x="534" y="281" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#333">Date</text>
+<text x="646" y="252" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#333">Choose time</text>
+<rect x="646" y="260" width="110" height="34" rx="5" fill="#fff" stroke="#a2aaa7"/>
+<text x="654" y="281" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#333">Select a time</text>
+<text x="526" y="320" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#333">Number of guests</text>
+<rect x="526" y="328" width="110" height="34" rx="5" fill="#fff" stroke="#a2aaa7"/>
+<text x="534" y="349" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#333">1</text>
+<text x="646" y="320" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#333">Occasion</text>
+<rect x="646" y="328" width="110" height="34" rx="5" fill="#fff" stroke="#a2aaa7"/>
+<text x="654" y="349" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#333">Birthday</text>
+<rect x="526" y="404" width="230" height="28" rx="5" fill="#8e9994" stroke="none"/>
+<text x="536" y="423" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="white">Make Your Reservation</text>
+<rect x="526" y="449" width="200" height="5" rx="2" fill="#a7b0ac" stroke="none"/>
+<rect x="788" y="210" width="138" height="180" rx="5" fill="#d7ddda" stroke="#a2aaa7"/>
+<path d="M788 210l138 180m0 -180l-138 180" stroke="#aab3ad" fill="none"/>
+<rect x="788" y="406" width="125" height="5" rx="2" fill="#a7b0ac" stroke="none"/>
+<rect x="788" y="419" width="100" height="5" rx="2" fill="#a7b0ac" stroke="none"/>
+<rect x="500" y="518" width="440" height="22" rx="0" fill="#e2e6e4" stroke="#a2aaa7"/>
+<text x="514" y="533" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#333">Little Lemon  •  Footer navigation</text>
+<text x="972" y="58" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#333">03 Confirmation — desktop</text>
+<rect x="972" y="72" width="440" height="468" rx="5" fill="#fff" stroke="#a2aaa7"/>
+<rect x="972" y="72" width="440" height="40" rx="0" fill="#f4f5f4" stroke="#a2aaa7"/>
+<text x="982" y="96" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#333">Little Lemon</text>
+<text x="1297" y="96" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#333">Home  Menu  Book</text>
+<rect x="1042" y="155" width="300" height="307" rx="5" fill="#fff" stroke="#a2aaa7"/>
+<text x="1169" y="196" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#333">✓</text>
+<text x="1066" y="233" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#333">Reservation confirmed!</text>
+<text x="1072" y="276" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#333">Date</text>
+<rect x="1217" y="269" width="84" height="5" rx="2" fill="#a7b0ac" stroke="none"/>
+<text x="1072" y="305" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#333">Time</text>
+<rect x="1217" y="298" width="84" height="5" rx="2" fill="#a7b0ac" stroke="none"/>
+<text x="1072" y="334" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#333">Guests</text>
+<rect x="1217" y="327" width="84" height="5" rx="2" fill="#a7b0ac" stroke="none"/>
+<text x="1072" y="363" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#333">Occasion</text>
+<rect x="1217" y="356" width="84" height="5" rx="2" fill="#a7b0ac" stroke="none"/>
+<rect x="1092" y="400" width="200" height="28" rx="5" fill="#8e9994" stroke="none"/>
+<text x="1102" y="419" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="white">Back to home</text>
+<rect x="972" y="518" width="440" height="22" rx="0" fill="#e2e6e4" stroke="#a2aaa7"/>
+<text x="986" y="533" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#333">Little Lemon  •  Footer navigation</text>
+<text x="28" y="576" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#333">04 Home — mobile</text>
+<rect x="28" y="590" width="232" height="355" rx="5" fill="#fff" stroke="#a2aaa7"/>
+<rect x="28" y="590" width="232" height="40" rx="0" fill="#f4f5f4" stroke="#a2aaa7"/>
+<text x="38" y="614" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#333">Little Lemon</text>
+<text x="145" y="614" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#333">Home  Menu  Book</text>
+<rect x="38" y="639" width="212" height="138" rx="5" fill="#e2e6e4" stroke="none"/>
+<text x="46" y="662" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#333">Little Lemon</text>
+<text x="46" y="680" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#333">Chicago</text>
+<rect x="46" y="693" width="115" height="5" rx="2" fill="#a7b0ac" stroke="none"/>
+<rect x="46" y="704" width="90" height="5" rx="2" fill="#a7b0ac" stroke="none"/>
+<rect x="169" y="682" width="68" height="67" rx="5" fill="#d7ddda" stroke="#a2aaa7"/>
+<path d="M169 682l68 67m0 -67l-68 67" stroke="#aab3ad" fill="none"/>
+<rect x="46" y="732" width="112" height="28" rx="5" fill="#8e9994" stroke="none"/>
+<text x="56" y="751" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="white">Reserve a table</text>
+<text x="40" y="797" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#333">Specials</text>
+<text x="42" y="819" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#333">Greek salad</text>
+<rect x="42" y="829" width="125" height="5" rx="2" fill="#a7b0ac" stroke="none"/>
+<rect x="186" y="805" width="60" height="44" rx="5" fill="#d7ddda" stroke="#a2aaa7"/>
+<path d="M186 805l60 44m0 -44l-60 44" stroke="#aab3ad" fill="none"/>
+<text x="42" y="873" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#333">Bruschetta</text>
+<rect x="42" y="883" width="125" height="5" rx="2" fill="#a7b0ac" stroke="none"/>
+<rect x="186" y="859" width="60" height="44" rx="5" fill="#d7ddda" stroke="#a2aaa7"/>
+<path d="M186 859l60 44m0 -44l-60 44" stroke="#aab3ad" fill="none"/>
+<rect x="28" y="925" width="232" height="20" rx="0" fill="#e2e6e4" stroke="#a2aaa7"/>
+<text x="38" y="939" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#333">Footer navigation</text>
+<text x="320" y="576" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#333">05 Booking — mobile</text>
+<rect x="320" y="590" width="232" height="355" rx="5" fill="#fff" stroke="#a2aaa7"/>
+<rect x="320" y="590" width="232" height="40" rx="0" fill="#f4f5f4" stroke="#a2aaa7"/>
+<text x="330" y="614" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#333">Little Lemon</text>
+<text x="437" y="614" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#333">Home  Menu  Book</text>
+<text x="333" y="660" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#333">Reserve a table</text>
+<text x="334" y="681" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#333">Choose date</text>
+<rect x="334" y="687" width="204" height="27" rx="5" fill="#fff" stroke="#a2aaa7"/>
+<text x="334" y="730" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#333">Choose time</text>
+<rect x="334" y="736" width="204" height="27" rx="5" fill="#fff" stroke="#a2aaa7"/>
+<text x="334" y="779" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#333">Number of guests</text>
+<rect x="334" y="785" width="204" height="27" rx="5" fill="#fff" stroke="#a2aaa7"/>
+<text x="334" y="828" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#333">Occasion</text>
+<rect x="334" y="834" width="204" height="27" rx="5" fill="#fff" stroke="#a2aaa7"/>
+<rect x="334" y="879" width="204" height="28" rx="5" fill="#8e9994" stroke="none"/>
+<text x="344" y="898" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="white">Make Your Reservation</text>
+<rect x="320" y="925" width="232" height="20" rx="0" fill="#e2e6e4" stroke="#a2aaa7"/>
+<text x="330" y="939" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#333">Footer navigation</text>
+<text x="612" y="576" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#333">06 Confirmation — mobile</text>
+<rect x="612" y="590" width="232" height="355" rx="5" fill="#fff" stroke="#a2aaa7"/>
+<rect x="612" y="590" width="232" height="40" rx="0" fill="#f4f5f4" stroke="#a2aaa7"/>
+<text x="622" y="614" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#333">Little Lemon</text>
+<text x="729" y="614" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#333">Home  Menu  Book</text>
+<text x="711" y="682" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#333">✓</text>
+<text x="629" y="713" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#333">Reservation confirmed!</text>
+<text x="634" y="751" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#333">Date</text>
+<rect x="752" y="744" width="60" height="5" rx="2" fill="#a7b0ac" stroke="none"/>
+<text x="634" y="781" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#333">Time</text>
+<rect x="752" y="774" width="60" height="5" rx="2" fill="#a7b0ac" stroke="none"/>
+<text x="634" y="811" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#333">Guests</text>
+<rect x="752" y="804" width="60" height="5" rx="2" fill="#a7b0ac" stroke="none"/>
+<text x="634" y="841" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#333">Occasion</text>
+<rect x="752" y="834" width="60" height="5" rx="2" fill="#a7b0ac" stroke="none"/>
+<rect x="634" y="880" width="188" height="28" rx="5" fill="#8e9994" stroke="none"/>
+<text x="644" y="899" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="white">Back to home</text>
+<rect x="612" y="925" width="232" height="20" rx="0" fill="#e2e6e4" stroke="#a2aaa7"/>
+<text x="622" y="939" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#333">Footer navigation</text>
+<text x="935" y="615" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#333">Interaction notes</text>
+<text x="935" y="646" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#333">Home CTA opens booking.</text>
+<text x="935" y="676" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#333">Choose date to load available times.</text>
+<text x="935" y="706" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#333">Select time, guests and occasion.</text>
+<text x="935" y="736" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#333">Validation stays beside each input.</text>
+<text x="935" y="766" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#333">Successful submission opens summary.</text>
+<text x="935" y="796" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#333">Back to home returns to the menu.</text>
+</svg>

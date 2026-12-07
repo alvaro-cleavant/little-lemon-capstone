@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/static/css/main.e6a37cb6.css",
+    "main.js": "/static/js/main.b1667373.js",
+    "static/media/grilled-fish.jpg": "/static/media/grilled-fish.3ffec566fb7bdf12b392.jpg",
+    "static/media/greek-salad.jpg": "/static/media/greek-salad.29ace8edc5ebcc4da062.jpg",
+    "static/media/pasta.jpg": "/static/media/pasta.f90f5592e357760c5de0.jpg",
+    "static/media/bruschetta.jpg": "/static/media/bruschetta.1a0d990872065d03a608.jpg",
+    "static/media/restaurant-hero.jpg": "/static/media/restaurant-hero.cb28950360e1db4af72f.jpg",
+    "static/media/little-lemon-logo.png": "/static/media/little-lemon-logo.d4cae6fac8384c2dae04.png",
+    "index.html": "/index.html",
+    "main.e6a37cb6.css.map": "/static/css/main.e6a37cb6.css.map",
+    "main.b1667373.js.map": "/static/js/main.b1667373.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6a37cb6.css",
+    "static/js/main.b1667373.js"
+  ]
+}
